@@ -59,3 +59,11 @@ El build de Vercel usa `npm run build` y publica el directorio `dist`.
 - Problema: la función `esAborto`, que reconoce una consulta cancelada al salir de la vista, estaba repetida en `useConsultaCripto` y en `useDetalleCripto`.
 - Cambio: quedó en `src/utils/esAborto.ts`. Los dos hooks la importan. Cancelar la solicitud al cambiar de vista sigue igual.
 - Comprobación: `npm run test` (6 pruebas), `npm run lint` y `npm run typecheck` terminaron sin errores. En el navegador, el detalle de Ethereum cargó y, al volver al listado, seguía indicado «1 favorito guardado».
+
+## Verificación final
+
+- Pruebas ejecutadas: `npm run test` (6 pruebas en 4 archivos) y `npm run lint` terminaron sin errores.
+- Build generado correctamente: `npm run build` creó la versión de producción en `dist/`.
+- Preview comprobado: `npm run preview` sirvió esa versión en local. Cargó la aplicación, consultó precios, navegó, conservó un favorito y no mostró errores bloqueantes en la consola.
+- Despliegue realizado: https://sepulveda-jocelin-modulo4.vercel.app, vinculado al repositorio `jsepulvedav/Sepulveda_Jocelin_Modulo4`.
+- Fecha de verificación: 8 de diciembre de 2026.
